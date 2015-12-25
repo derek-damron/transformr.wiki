@@ -1,10 +1,10 @@
 # Directory
-* [Home][home]
-* [Philosophy][philosophy]
-* Functions
-  * [trim][trim]
-  * [rescale][rescale]
-  * [corral][corral]
+[Home][home]
+[Philosophy][philosophy]
+Functions
+  [trim][trim]
+  [rescale][rescale]
+  [corral][corral]
 
 [home]: https://github.com/derek-damron/transform/wiki/home
 [philosophy]: https://github.com/derek-damron/transform/wiki/philosophy
