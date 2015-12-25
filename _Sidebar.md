@@ -1,4 +1,4 @@
-# My menu
+# Directory
 * [Home][home]
 * [Philosophy][philosophy]
 * Functions
