@@ -1,14 +1,16 @@
-# Directory
+# Wiki Directory
 * [Home][home]
-* Introduction
+* Getting Started
+  * [Installation][installation]
   * [Philosophy][philosophy]
   * [Schema][schema]
 * Functions
   * [trim][trim]
   * [rescale][rescale]
-  * [corral][corral]
+  * [`corral`][corral]
 
 [home]: https://github.com/derek-damron/transform/wiki/home
+[installation]: https://github.com/derek-damron/transform/wiki/installation
 [philosophy]: https://github.com/derek-damron/transform/wiki/philosophy
 [schema]: https://github.com/derek-damron/transform/wiki/schema
 [trim]: https://github.com/derek-damron/transform/wiki/trim
