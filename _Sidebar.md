@@ -7,7 +7,7 @@
 * Functions
   * [trim][trim]
   * [rescale][rescale]
-  * [`corral`][corral]
+  * [corral][corral]
 
 [home]: https://github.com/derek-damron/transform/wiki/home
 [installation]: https://github.com/derek-damron/transform/wiki/installation
