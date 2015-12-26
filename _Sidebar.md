@@ -3,7 +3,7 @@
 * Getting Started
   * [Installation][installation]
   * [Philosophy][philosophy]
-  * [Schema][schema]
+  * [Contributing][contributing]
 * Functions
   * [trim][trim]
   * [rescale][rescale]
@@ -12,7 +12,7 @@
 [home]: https://github.com/derek-damron/transform/wiki/home
 [installation]: https://github.com/derek-damron/transform/wiki/installation
 [philosophy]: https://github.com/derek-damron/transform/wiki/philosophy
-[schema]: https://github.com/derek-damron/transform/wiki/schema
+[contributing]: https://github.com/derek-damron/transform/wiki/contributing
 [trim]: https://github.com/derek-damron/transform/wiki/trim
 [rescale]: https://github.com/derek-damron/transform/wiki/rescale
 [corral]: https://github.com/derek-damron/transform/wiki/corral
