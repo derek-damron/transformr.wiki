@@ -1,6 +1,6 @@
 ***
 
-**transform** is a work in constant progress, so please reach out if you have any ideas for expanding its capabilities.  
+**transform** can't become its best self without you, so please reach out if you have any ideas for improvements!
 
 Potential improvements include (but are certainly not limited to):
 
