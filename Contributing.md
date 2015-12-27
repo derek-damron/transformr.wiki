@@ -1,7 +1,17 @@
 ***
 
-**transform** is a work in constant progress, so if you have any ideas for expanding it's capabilities then please reach out!  
+**transform** is a work in constant progress, so please reach out if you have any ideas for expanding its capabilities.  
 
-The best way to discuss new functionality for **transform** is to <a href="https://github.com/derek-damron/transform/issues/new" target="_blank">open up an issue here on Github</a>.  No potential improvement is too small to discuss, whether the idea is simply adding a new option to an existing function or creating a new function entirely.
+Potential improvements include (but are certainly not limited to):
 
-If seeing an example issue for an additional feature would be helpful, <a href="https://github.com/derek-damron/transform/issues/1" target="_blank">take a look at this issue</a>.
+* New functions
+* New function arguments/options
+* "Smarter" function defaults
+
+The best way to discuss new functionality for **transform** is to <a href="https://github.com/derek-damron/transform/issues/new" target="_blank">open up an issue here on Github</a>.  In order to get the conversation started quickly, try to include the following information in the issue you create:
+
+* A short description (e.g. for a new function, what the function would do)
+* Any new or change in syntax
+* Simple test cases that demonstrate the new functionality
+
+If seeing an example issue for an additional feature would be helpful, <a href="https://github.com/derek-damron/transform/issues/1" target="_blank">take a look at this issue created for an additional argument in the `corral` function</a>.
