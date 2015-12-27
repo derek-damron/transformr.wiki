@@ -10,8 +10,7 @@ Potential improvements include (but are certainly not limited to):
 
 The best way to discuss new functionality for **transform** is to <a href="https://github.com/derek-damron/transform/issues/new" target="_blank">open up an issue here on Github</a>.  In order to get the conversation started quickly, try to include the following information in the issue you create:
 
-* A short description (e.g. for a new function, what the function would do)
-* Any new or change in syntax
-* Simple test cases that demonstrate the new functionality
+1. **A short description** of the new functionality (e.g. for a new function, what the function would do)
+2. **Simple test cases** that demonstrate the new functionality
 
 If seeing an example issue for an additional feature would be helpful, <a href="https://github.com/derek-damron/transform/issues/1" target="_blank">take a look at this issue created for an additional argument in the `corral` function</a>.
