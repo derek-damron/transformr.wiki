@@ -16,7 +16,7 @@ Percentile table:
 
 |     |       x       | trim(x, "percentile", lo=.1, hi=.9) | trim(x, "percentile", lo=.1) | trim(x, "percentile", hi=.9) |
 |-----|:-------------:|:-----------------------------------:|:----------------------------:|:----------------------------:|
-|     |  Min. : 1.00  |             Min. :1.367             |         Min. : 1.367         |          Min. :1.000         |
+|     |  Min. : 1.00  |             **Min. :1.367**             |         Min. : 1.367         |          Min. :1.000         |
 |     | 1st Qu.: 3.25 |            1st Qu.:3.250            |        1st Qu.: 3.250        |         1st Qu.:3.250        |
 |     | Median : 5.50 |            Median :5.500            |        Median : 5.500        |         Median :5.500        |
 |     |  Mean : 5.50  |             Mean :5.500             |         Mean : 5.537         |          Mean :5.463         |
