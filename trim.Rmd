@@ -13,45 +13,22 @@ Prose, prose, prose.
 
 Value table:
 
-```{r, echo=FALSE, results='asis'}
-library(transform)
-df <- data.frame(x=1:5)
-df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, "v", lo=2, hi=4)
-df$`trim(x, "value", lo=2)` <- trim(df$x, "v", lo=2)
-df$`trim(x, "value", hi=4)` <- trim(df$x, "v", hi=4)
-
-df[] <- lapply(df, as.character)
-knitr::kable(df, align="c")
-```
-
 ```{r, echo=FALSE, results='asis', warnings=FALSE}
 library(transform)
 library(pander)
 df <- data.frame(x=1:5)
-#df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, "v", lo=2, hi=4)
-df$y1 <- trim(df$x, "v", lo=2, hi=4)
-df$y2 <- trim(df$x, "v", lo=2)
-df$y3 <- trim(df$x, "v", hi=4)
-emph_cells <- rbind( cbind(row=which(df$y1 != df$x, arr.ind=TRUE), col=2)
-                   , cbind(row=which(df$y2 != df$x, arr.ind=TRUE), col=3)
-                   , cbind(row=which(df$y3 != df$x, arr.ind=TRUE), col=4)
+df$col2 <- trim(df$x, "v", lo=2, hi=4)
+df$col3 <- trim(df$x, "v", lo=2)
+df$col4 <- trim(df$x, "v", hi=4)
+emph_cells <- rbind( cbind(row=which(df$col2 != df$x, arr.ind=TRUE), col=2)
+                   , cbind(row=which(df$col3 != df$x, arr.ind=TRUE), col=3)
+                   , cbind(row=which(df$col4 != df$x, arr.ind=TRUE), col=4)
                    )
-names(df) <- c( "x"
+emphasize.strong.cells(emph_cells)
+names(df) <- c( 'x'
               , 'trim(x, "value", lo=2, hi=4)'
               , 'trim(x, "value", lo=2)'
               , 'trim(x, "value", hi=4)'
               )
-emphasize.strong.cells(emph_cells)
 pandoc.table(df, style="rmarkdown", split.tables=200)
-```
-
-Percentile table:
-
-```{r, echo=FALSE, results='asis'}
-library(transform)
-df <- data.frame(x=1:10)
-df$`trim(x, "percentile", lo=.1, hi=.9)` <- trim(df$x, "p", lo=.1, hi=.9)
-df$`trim(x, "percentile", lo=.1)` <- trim(df$x, "p", lo=.1)
-df$`trim(x, "percentile", hi=.9)` <- trim(df$x, "p", hi=.9)
-knitr::kable(summary(df), align="c")
 ```
