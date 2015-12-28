@@ -16,17 +16,8 @@ Value table:
 ```{r, echo=FALSE, results='asis'}
 library(transform)
 df <- data.frame(x=c(1:5, NA))
-df$`lo=2 & hi=4` <- trim(df$x, lo=2, hi=4)
-df$`lo=3` <- trim(df$x, lo=3)
-df$`hi=3` <- trim(df$x, hi=3)
-knitr::kable(df, align="c")
-```
-
-```{r, echo=FALSE, results='asis'}
-library(transform)
-df <- data.frame(x=c(1:5, NA))
-df$`trim(x, lo=2, hi=4)` <- trim(df$x, lo=2, hi=4)
-df$`trim(x, lo=3)` <- trim(df$x, lo=3)
-df$`trim(x, hi=3)` <- trim(df$x, hi=3)
+df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, lo=2, hi=4)
+df$`trim(x, "value", lo=3)` <- trim(df$x, lo=3)
+df$`trim(x, "value", hi=3)` <- trim(df$x, hi=3)
 knitr::kable(df, align="c")
 ```
