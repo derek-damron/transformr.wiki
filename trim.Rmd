@@ -34,6 +34,11 @@ emph_cells <- rbind( cbind(row=which(df$y1 != df$x, arr.ind=TRUE), col=2)
                    , cbind(row=which(df$y2 != df$x, arr.ind=TRUE), col=3)
                    , cbind(row=which(df$y3 != df$x, arr.ind=TRUE), col=4)
                    )
+names(df) <- c( "x"
+              , '`trim(df$x, "v", lo=2, hi=4)`'
+              , 'trim(df$x, "v", lo=2)'
+              , 'trim(df$x, "v", hi=4)'
+              )
 emphasize.strong.cells(emph_cells)
 emphasize.italics.cells(emph_cells)
 pandoc.table(df, style="rmarkdown")
