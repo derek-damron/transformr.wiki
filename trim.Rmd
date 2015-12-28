@@ -14,7 +14,8 @@ Prose, prose, prose.
 Table:
 
 ```{r, echo=FALSE, results='asis'}
+library(transform)
 df <- data.frame(x=c(1:10, NA))
-df$y <- 1:11
-knitr::kable(df)
+df$y <- trim(df$x, lo=2, hi=9)
+knitr::kable(df, align="c")
 ```
