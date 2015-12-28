@@ -40,7 +40,6 @@ names(df) <- c( "x"
               , 'trim(x, "value", hi=4)'
               )
 emphasize.strong.cells(emph_cells)
-emphasize.italics.cells(emph_cells)
 pandoc.table(df, style="rmarkdown")
 ```
 
