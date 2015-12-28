@@ -14,47 +14,35 @@ Value table:
 
 <table>
 <colgroup>
-<col width="27%" />
-<col width="12%" />
-<col width="8%" />
-<col width="11%" />
-<col width="11%" />
-<col width="11%" />
+<col width="5%" />
+<col width="6%" />
 </colgroup>
 <thead>
 <tr class="header">
-<th align="center"> </th>
-<th align="center">mpg</th>
-<th align="center">cyl</th>
-<th align="center">disp</th>
-<th align="center">hp</th>
-<th align="center">drat</th>
+<th align="center">x</th>
+<th align="center">y</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td align="center"><strong>Mazda RX4</strong></td>
-<td align="center"><strong>21</strong></td>
-<td align="center">6</td>
-<td align="center"><strong>160</strong></td>
-<td align="center"><strong>110</strong></td>
-<td align="center">3.9</td>
+<td align="center">1</td>
+<td align="center"><strong>2</strong></td>
 </tr>
 <tr class="even">
-<td align="center"><strong>Mazda RX4 Wag</strong></td>
-<td align="center"><strong>21</strong></td>
-<td align="center">6</td>
-<td align="center"><strong>160</strong></td>
-<td align="center"><strong>110</strong></td>
-<td align="center">3.9</td>
+<td align="center">2</td>
+<td align="center">2</td>
 </tr>
 <tr class="odd">
-<td align="center"><strong>Datsun 710</strong></td>
-<td align="center"><strong>22.8</strong></td>
+<td align="center">3</td>
+<td align="center">3</td>
+</tr>
+<tr class="even">
 <td align="center">4</td>
-<td align="center"><strong>108</strong></td>
-<td align="center"><strong>93</strong></td>
-<td align="center">3.85</td>
+<td align="center">4</td>
+</tr>
+<tr class="odd">
+<td align="center">5</td>
+<td align="center"><strong>4</strong></td>
 </tr>
 </tbody>
 </table>
