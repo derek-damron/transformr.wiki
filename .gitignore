@@ -1,2 +1,4 @@
 transform.wiki.Rproj
 .Rproj.user
+.RData
+.Rhistory
