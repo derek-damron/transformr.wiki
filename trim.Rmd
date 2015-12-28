@@ -29,7 +29,7 @@ df <- data.frame(x=1:5)
 #df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, "v", lo=2, hi=4)
 df$y <- trim(df$x, "v", lo=2, hi=4)
 emphasize.strong.cells(cbind(row=which(df$y != df$x, arr.ind=TRUE), col=2))
-pander(df)
+pandoc.table(df)
 ```
 
 Percentile table:
