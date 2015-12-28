@@ -25,13 +25,9 @@ knitr::kable(df, align="c")
 ```{r, echo=FALSE, results='asis'}
 library(transform)
 library(pander)
-df <- data.frame(x=1:5)
-df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, "v", lo=2, hi=4)
-df$`trim(x, "value", lo=2)` <- trim(df$x, "v", lo=2)
-df$`trim(x, "value", hi=4)` <- trim(df$x, "v", hi=4)
-set.alignment('center')
-which(df > 3, arr.ind = TRUE)
-pander(df)
+t <- mtcars[1:3, 1:5]
+emphasize.strong.cells(which(t > 20, arr.ind = TRUE))
+pander(t)
 ```
 
 Percentile table:
