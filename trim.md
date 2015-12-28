@@ -12,40 +12,13 @@ Value table:
 |  4  |               4              |            4           |            4           |
 |  5  |               4              |            5           |            4           |
 
-<table>
-<colgroup>
-<col width="5%" />
-<col width="6%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th align="center">x</th>
-<th align="center">y</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td align="center">1</td>
-<td align="center"><strong>2</strong></td>
-</tr>
-<tr class="even">
-<td align="center">2</td>
-<td align="center">2</td>
-</tr>
-<tr class="odd">
-<td align="center">3</td>
-<td align="center">3</td>
-</tr>
-<tr class="even">
-<td align="center">4</td>
-<td align="center">4</td>
-</tr>
-<tr class="odd">
-<td align="center">5</td>
-<td align="center"><strong>4</strong></td>
-</tr>
-</tbody>
-</table>
+|  x  |   y   |
+|:---:|:-----:|
+|  1  | **2** |
+|  2  |   2   |
+|  3  |   3   |
+|  4  |   4   |
+|  5  | **4** |
 
 Percentile table:
 
