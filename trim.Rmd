@@ -19,6 +19,8 @@ df <- data.frame(x=1:5)
 df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, "v", lo=2, hi=4)
 df$`trim(x, "value", lo=2)` <- trim(df$x, "v", lo=2)
 df$`trim(x, "value", hi=4)` <- trim(df$x, "v", hi=4)
+
+df[] <- lapply(df, as.character)
 knitr::kable(df, align="c")
 ```
 
@@ -40,7 +42,7 @@ names(df) <- c( "x"
               , 'trim(x, "value", hi=4)'
               )
 emphasize.strong.cells(emph_cells)
-pandoc.table(df, style="grid")
+pandoc.table(df, style="rmarkdown", split.tables=200)
 ```
 
 Percentile table:
