@@ -9,9 +9,17 @@ output:
 
 ***
 
-Prose, prose, prose.
+## Under construction
 
-Value table:
+###### Function call:
+
+```r
+trim(x, type = c("smart", "value", "percentile"), lo, hi)
+```
+
+`trim` returns a trimmed version of the numeric vector `x` based on `type`.
+
+Simple example using `type="value"`:
 
 ```{r, echo=FALSE, results='asis', warnings=FALSE}
 library(transform)
@@ -30,5 +38,31 @@ names(df) <- c( 'x'
               , 'trim(x, "value", lo=2)'
               , 'trim(x, "value", hi=4)'
               )
-pandoc.table(df, style="rmarkdown", split.tables=200)
+pandoc.table(df, style="rmarkdown", split.tables=100)
+```
+
+The process is similar for `type="percentile"`, where there is an intermediate
+step of calculating the percentiles before doing the trim.
+
+NA values are ignored during the trimming process but are preserved in the 
+output.  Building off the previous example:
+
+```{r, echo=FALSE, results='asis', warnings=FALSE}
+library(transform)
+library(pander)
+df <- data.frame(x=c(NA, 1:2, NA, 3:5, NA))
+df$col2 <- trim(df$x, "v", lo=2, hi=4)
+df$col3 <- trim(df$x, "v", lo=2)
+df$col4 <- trim(df$x, "v", hi=4)
+emph_cells <- rbind( cbind(row=which(df$col2 != df$x, arr.ind=TRUE), col=2)
+                   , cbind(row=which(df$col3 != df$x, arr.ind=TRUE), col=3)
+                   , cbind(row=which(df$col4 != df$x, arr.ind=TRUE), col=4)
+                   )
+emphasize.strong.cells(emph_cells)
+names(df) <- c( 'x'
+              , 'trim(x, "value", lo=2, hi=4)'
+              , 'trim(x, "value", lo=2)'
+              , 'trim(x, "value", hi=4)'
+              )
+pandoc.table(df, style="rmarkdown", split.tables=100)
 ```
