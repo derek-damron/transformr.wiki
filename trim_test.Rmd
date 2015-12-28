@@ -7,8 +7,8 @@ output:
     variant: markdown_github
 ---
 
-Header 1
----
+___
+
 This is a test.
 
 Test, test, test.
