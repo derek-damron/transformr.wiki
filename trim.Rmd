@@ -17,8 +17,8 @@ Value table:
 library(transform)
 df <- data.frame(x=1:5)
 df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, "v", lo=2, hi=4)
-df$`trim(x, "value", lo=3)` <- trim(df$x, "v", lo=3)
-df$`trim(x, "value", hi=3)` <- trim(df$x, "v", hi=3)
+df$`trim(x, "value", lo=2)` <- trim(df$x, "v", lo=2)
+df$`trim(x, "value", hi=4)` <- trim(df$x, "v", hi=4)
 knitr::kable(df, align="c")
 ```
 
@@ -28,7 +28,7 @@ Percentile table:
 library(transform)
 df <- data.frame(x=1:10)
 df$`trim(x, "percentile", lo=.1, hi=.9)` <- trim(df$x, "p", lo=.1, hi=.9)
-df$`trim(x, "percentile", lo=.5)` <- trim(df$x, "p", lo=.5)
-df$`trim(x, "percentile", hi=.5)` <- trim(df$x, "p", hi=.5)
-knitr::kable(df, align="c")
+df$`trim(x, "percentile", lo=.1)` <- trim(df$x, "p", lo=.1)
+df$`trim(x, "percentile", hi=.9)` <- trim(df$x, "p", hi=.9)
+knitr::kable(summary(df), align="c")
 ```
