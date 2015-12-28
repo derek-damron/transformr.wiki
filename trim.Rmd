@@ -22,6 +22,18 @@ df$`trim(x, "value", hi=4)` <- trim(df$x, "v", hi=4)
 knitr::kable(df, align="c")
 ```
 
+```{r, echo=FALSE, results='asis'}
+library(transform)
+library(pander)
+df <- data.frame(x=1:5)
+df$`trim(x, "value", lo=2, hi=4)` <- trim(df$x, "v", lo=2, hi=4)
+df$`trim(x, "value", lo=2)` <- trim(df$x, "v", lo=2)
+df$`trim(x, "value", hi=4)` <- trim(df$x, "v", hi=4)
+set.alignment('center')
+which(df > 3, arr.ind = TRUE)
+pander(df)
+```
+
 Percentile table:
 
 ```{r, echo=FALSE, results='asis'}
