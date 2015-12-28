@@ -1,0 +1,29 @@
+---
+title: "Test"
+author: Test Test
+date: Jan 1, 1900
+output:
+  md_document:
+    variant: markdown_github
+---
+
+Header 1
+---
+This is a test.
+
+Test, test, test.
+
+I must have tested this a `r 1e3` times!
+
+It makes me so:
+
+```{r, echo=FALSE}
+data(iris)
+summary(iris)
+```
+
+Table:
+
+```{r, echo=FALSE, results='asis'}
+knitr::kable(mtcars)
+```
