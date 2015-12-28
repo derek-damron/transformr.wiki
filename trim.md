@@ -5,13 +5,11 @@ Under construction
 
 ###### Disclaimer:
 
-``` r
-Disclaimer
+###### This Wiki page is meant to be an introduction to using trim.
 
-This Wiki page is meant to be an introduction to using trim.  
-For more technical information on using trim, please see the 
-function documentation within R by using ?trim or help(trim).
-```
+###### For more technical information on using trim, please see the
+
+###### function documentation within R by using ?trim or help(trim).
 
 `trim` returns a trimmed version of the numeric vector `x` based on `type`.
 
