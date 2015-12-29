@@ -1,5 +1,3 @@
-***
-
 **transform** can't become its best self without you, so please reach out if you have any ideas for improvements!
 
 Potential improvements include (but are certainly not limited to):
