@@ -1,5 +1,3 @@
-***
-
 You can install the most recent version of **transform** using the R code below.
 
 ```r
