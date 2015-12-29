@@ -1,5 +1,3 @@
-***
-
 Few people benefit from open source code that is difficult to use.  To this end, here are three user-centric ideas that inform the development of **transform**:
 
 #### 1. Users should be able to easily read a function call and understand what will occur.
