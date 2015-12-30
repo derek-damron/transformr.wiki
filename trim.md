@@ -20,29 +20,7 @@ The table below shows what the resulting variables would look like, where the va
 |  4  |       4       |      4      |       4      |
 |  5  |     **4**     |      5      |     **4**    |
 
-All three of these trimmed versions of `x` can be achieved using the `trim` function:
-
-``` r
-library(transform)
-x <- 1:5
-trim(x, type="value", lo=2, hi=4)
-```
-
-    ## [1] 2 2 3 4 4
-
-``` r
-trim(x, type="value", lo=2)
-```
-
-    ## [1] 2 2 3 4 5
-
-``` r
-trim(x, type="value", hi=4)
-```
-
-    ## [1] 1 2 3 4 4
-
-`trim` can also trim based on percentiles and will automatically ignore `NA` values contained in `x` (but will preserve there positions in the output for convenience).
+`trim` allows you to quickly do these types of transformation, whether you want use raw values (like the example above) or by percentiles (e.g. trim the 5% of observations with the highest value).
 
 For more technical information about `trim`, please review the function documentation within R by using `?trim` or `help(trim)`.
 
