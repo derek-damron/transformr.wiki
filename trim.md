@@ -1,4 +1,4 @@
-###### Disclaimer: This Wiki page is meant to be a simple, non-technical introduction to using `trim`. For more technical information, please see the function documentation within R by using `?trim` or `help(trim)`.
+###### Disclaimer: This Wiki page is meant to be a simple, non-technical introduction to the function `trim`. For more technical information, please see the function documentation within R by using `?trim` or `help(trim)`.
 
 Trimming is a process by which we "round" values of a numeric variable to have a specified minimum and/or maximum value. Trimming can be useful in a variety of circumstances, such as "capping" a numeric variable a specific value to reduce the effect of high-valued outliers on predictive algorithms.
 
@@ -20,7 +20,7 @@ The table below shows what the resulting variables would look like, where the va
 |  4  |       4       |      4      |       4      |
 |  5  |     **4**     |      5      |     **4**    |
 
-`trim` allows you to quickly do these types of transformation, whether you want use raw values (like the example above) or by percentiles (e.g. trim the 5% of observations with the highest value).
+`trim` allows you to quickly do these types of transformation, whether you want use raw values (like the example above) or by percentiles (e.g. trim the 5% of observations with the highest value). Furthermore, `trim` can handle both one-sided and two-sided trimming and preserves `NA` values from the original input.
 
 For more technical information about `trim`, please review the function documentation within R by using `?trim` or `help(trim)`.
 
