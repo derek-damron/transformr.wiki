@@ -7,13 +7,13 @@ output:
     variant: markdown_github
 ---
 
-###### Disclaimer: This Wiki page is meant to be a simple introduction to using `trim`.  For more technical information, please see the function documentation within R by using `?trim` or `help(trim)`.
+###### Disclaimer: This Wiki page is meant to be a simple, non-technical introduction to using `trim`.  For more technical information, please see the function documentation within R by using `?trim` or `help(trim)`.
 
-"Trimming" is a process by which we "round" values of a numeric variable to have a specified minimum and/or maximum value.  Trimming can be useful in a variety of circumstances, such as "capping" a numeric variable a specific value to reduce the effect of high-valued outliers on predictive algorithms.
+Trimming is a process by which we "round" values of a numeric variable to have a specified minimum and/or maximum value.  Trimming can be useful in a variety of circumstances, such as "capping" a numeric variable a specific value to reduce the effect of high-valued outliers on predictive algorithms.
 
-Of course, make sure you understand *why* you are trimming before you start brandishing your digital shears at the data.
+Of course, always make sure you understand ***why*** you are trimming a variable before you start brandishing your digital shears at the data.
 
-To illustrate what a trimmed variable might look like, say we have the variable `x=c(1, 2, 3, 4, 5)`.  Assume, for our mutual amusement, that we want to create three variables from `x`:
+To illustrate what a trimmed variable might look like, say we have the variable `x` that takes the values one through five.  Assume, for our mutual amusement, that we want to create three different variables from `x`:
 
 1. `x` trimmed on the low end at 2 and on the high end at 4
 2. `x` trimmed only on the low end at 2
