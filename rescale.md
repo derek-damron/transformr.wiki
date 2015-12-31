@@ -7,7 +7,7 @@ Of course, always make sure you understand ***why*** you are rescaling a variabl
 To illustrate what a rescaled variable might look like, say we have the variable `x` that is approximately normal with a mean of -3 and a standard deviation of 1/2. Assume, for our mutual amusement, that we want to create two different transformations of `x`:
 
 1.  `x` rescaled to a standard normal variable (i.e. normal with mean of 0 and standard deviation of 1)
-2.  `x` rescaled to be between 0 and 1.
+2.  `x` rescaled to be between 0 and 1
 
 The graph below shows what the densities of resulting variables would look like compared to `x`.
 
@@ -17,4 +17,4 @@ The graph below shows what the densities of resulting variables would look like 
 
 For more technical information about `rescale`, please see the function documentation within R by using `?rescale` or `help(rescale)`.
 
-Happy rescaleming!
+Happy rescaling!

@@ -1,0 +1,52 @@
+---
+title: "transform Wiki - rescale"
+author: Derek Damron
+date: Dec 31, 2015
+output:
+  md_document:
+    variant: markdown_github
+---
+
+###### Disclaimer: This Wiki page is meant to be a simple, non-technical introduction to the function `corral`.  For technical information about `corral`, please see the function documentation within R by using `?corral` or `help(corral)`.
+
+Corralling is a process by which we group together uninteresting values of a categorical variable.  Corralling can be useful in a variety of circumstances, such as grouping together infrequent values of a categorical variable to produce cleaner tables and plots.
+
+Of course, always make sure you understand ***why*** you are corralling a variable before you start brandishing your digital shears at the data.
+
+To illustrate what a corralled variable might look like, say we have the variable `x` that consists of five different colors.  Assume, for our mutual amusement, that we want to create two different transformations of `x`:
+
+1. `x` corralled to keep the two most common colors and group all less common colors
+2. `x` corralled to keep Red and Green and group all other colors
+
+The table below shows what the resulting variables would look like, where the values that have changed from `x` are **bolded**.
+
+```{r, echo=FALSE, results='asis', warnings=FALSE}
+library(transform)
+library(pander)
+# Create data
+df <- data.frame( x=rep( c("Red", "Blue", "Green", "Orange", "Pink")
+                       , times=c(3, 2, 1, 1, 1)
+                       )
+                , stringsAsFactors=FALSE
+                )
+df$col2 <- corral(df$x, "size", 3)
+df$col3 <- corral(df$x, "size", c("Red", "Green"))
+# Identify which cells to emphasize
+emph_cells <- rbind( cbind(row=which(df$col2 != df$x, arr.ind=TRUE), col=2)
+                   , cbind(row=which(df$col3 != df$x, arr.ind=TRUE), col=3)
+                   )
+emphasize.strong.cells(emph_cells)
+# Clean column names
+names(df) <- c( 'x'
+              , '1. Two most common colors'
+              , '2. Red and Green'
+              )
+# Tabulate
+pandoc.table(df, style="rmarkdown", split.tables=100)
+```
+
+`corral` allows you to quickly and conveniently do these types of transformations, whether you want to corral based on the most common groups or groups you are explicitly interested in.
+
+For more technical information about `corral`, please see the function documentation within R by using `?corral` or `help(corral)`.
+
+Happy corralling!
