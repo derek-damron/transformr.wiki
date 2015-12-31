@@ -4,7 +4,7 @@
   * [Installation][installation]
   * [Philosophy][philosophy]
   * [Contributing][contributing]
-* [Functions][functions]
+* Functions
   * [trim][trim]
   * [rescale][rescale]
   * [corral][corral]
@@ -13,7 +13,6 @@
 [installation]: https://github.com/derek-damron/transform/wiki/installation
 [philosophy]: https://github.com/derek-damron/transform/wiki/philosophy
 [contributing]: https://github.com/derek-damron/transform/wiki/contributing
-[functions]: https://github.com/derek-damron/transform/wiki/functions
 [trim]: https://github.com/derek-damron/transform/wiki/trim
 [rescale]: https://github.com/derek-damron/transform/wiki/rescale
 [corral]: https://github.com/derek-damron/transform/wiki/corral
