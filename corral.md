@@ -1,6 +1,6 @@
 ###### Disclaimer: This Wiki page is meant to be a simple, non-technical introduction to the function `corral`. For technical information about `corral`, please see the function documentation within R by using `?corral` or `help(corral)`.
 
-Corralling is a process by which we group together uninteresting values of a categorical variable. Corralling can be useful in a variety of circumstances, such as grouping together infrequent values of a categorical variable to produce cleaner tables and plots.
+Corralling is a process by which we group together uncommon or uninteresting values of a categorical variable. Corralling can be useful in a variety of circumstances, such as grouping together infrequent values of a categorical variable to produce cleaner tables and plots.
 
 Of course, always make sure you understand ***why*** you are corralling a variable before you start brandishing your digital shears at the data.
 

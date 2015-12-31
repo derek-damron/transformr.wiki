@@ -10,7 +10,7 @@ To illustrate what a trimmed variable might look like, say we have the variable 
 2.  `x` trimmed only on the low end at 2
 3.  `x` trimmed only on the high end at 4
 
-The table below shows what the resulting variables would look like, where the values that have changed from `x` are in **bold**.
+The table below shows what the resulting variables would look like, where the values that have changed from `x` are **bolded**.
 
 |  x  | 1. Both sides | 2. Only low | 3. Only high |
 |:---:|:-------------:|:-----------:|:------------:|
