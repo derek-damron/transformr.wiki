@@ -9,39 +9,55 @@ output:
 
 ###### Disclaimer: This Wiki page is meant to be a simple, non-technical introduction to the function `rescale`.  For technical information about `rescale`, please see the function documentation within R by using `?rescale` or `help(rescale)`.
 
-Rescaling is a process by which we recalibrate the values of a numeric variable to have a specified distribution or minimum and maximum value.  Rescaling can be useful in a variety of circumstances, such as forcing a numeric variable to have values between zero and one so that a predictive algorithm using gradient descent might converge more quickly.
+Rescaling is a process by which we recalibrate the values of a numeric variable to have a specified distribution or minimum and maximum value.  Rescaling can be useful in a variety of circumstances, such as forcing a numeric variable to mimic a standard normal distribution so that relative differences can be analyzed in terms of standard deviations from mean.
 
 Of course, always make sure you understand ***why*** you are rescaling a variable before you start brandishing your digital shears at the data.
 
-To illustrate what a rescaled variable might look like, say we have the variable `x` that is sampled randomly from .  Assume, for our mutual amusement, that we want to create three different variables from `x`:
+To illustrate what a rescaled variable might look like, say we have the variable `x` that is approximately normal with a mean of -3 and a standard deviation of 1/2.  Assume, for our mutual amusement, that we want to create two different transformations of `x`:
 
-1. `x` trimmed on the low end at 2 and on the high end at 4
-2. `x` trimmed only on the low end at 2
-3. `x` trimmed only on the high end at 4
+1. `x` rescaled to a standard normal variable (i.e. mean of 0 and standard deviation of 1)
+2. `x` rescaled to be between 0 and 1.
 
-The table below shows what the resulting variables would look like, where the values that have changed from `x` are in **bold**.
+The graph below shows what the resulting variables would look like compared to `x`.
 
-```{r, echo=FALSE, results='asis', warnings=FALSE}
+```{r, echo=FALSE, warnings=FALSE}
 library(transform)
 library(ggplot2)
-df <- data.frame(x=1:5)
-df$y <- 1:5
-# df$col3 <- rescale(df$x, "v", lo=2)
-# df$col4 <- rescale(df$x, "v", hi=4)
-# emph_cells <- rbind( cbind(row=which(df$col2 != df$x, arr.ind=TRUE), col=2)
-#                    , cbind(row=which(df$col3 != df$x, arr.ind=TRUE), col=3)
-#                    , cbind(row=which(df$col4 != df$x, arr.ind=TRUE), col=4)
-#                    )
-# emphasize.strong.cells(emph_cells)
-# names(df) <- c( 'x'
-#               , '1. Both sides'
-#               , '2. Only low'
-#               , '3. Only high'
-#               )
-ggplot(df) + geom_point(aes(x, y))
+library(reshape2)
+set.seed(666)
+# Simulate data
+size <- 1e4
+x <- rnorm(size, mean=-3, sd=1/2)
+density_x <- density(x)
+df_x <- data.frame(x=density_x$x, 
+                   y=density_x$y, 
+                   label="x")
+# Rescale to standard normal
+x_norm <- rescale(x, "normal")
+density_x_norm <- density(x_norm)
+df_x_norm <- data.frame(x=density_x_norm$x, 
+                        y=density_x_norm$y, 
+                        label="1. Standard Normal")
+# Rescale to 0/1
+x_unif <- rescale(x, "uniform")
+density_x_unif <- density(x_unif)
+df_x_unif <- data.frame(x=density_x_unif$x, 
+                        y=density_x_unif$y, 
+                        label="2. Between 0 and 1")
+# Append data sets
+df <- rbind(df_x,
+            df_x_norm,
+            df_x_unif)
+# Plot
+( ggplot(df)
++ geom_line(aes(x=x, y=y, color=label), lwd=1.2)
++ scale_x_continuous("x", breaks=seq(-4, 4, by=2))
++ scale_y_continuous("")
++ scale_color_discrete("Density")
+)
 ```
 
-`rescale` allows you to quickly do these types of transformations, whether you want use raw values (like the example above) or by percentiles (e.g. rescale the 5% of observations with the highest value).
+`rescale` allows you to quickly and conveniently do these types of transformations, whether you want to rescale using a normal-type transformation (e.g. convert into a standard normal) or a uniform-type transformation (i.e. set the minimum and maximum values).
 
 For more technical information about `rescale`, please see the function documentation within R by using `?rescale` or `help(rescale)`.
 
