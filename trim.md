@@ -20,7 +20,7 @@ The table below shows what the resulting variables would look like, where the va
 |  4  |       4       |      4      |       4      |
 |  5  |     **4**     |      5      |     **4**    |
 
-`trim` allows you to quickly and conveniently do these types of transformations, whether you want use raw values (like the example above) or by percentiles (e.g. trim the 5% of observations with the highest value).
+`trim` allows you to quickly and conveniently do these types of transformations, whether you want trim using raw values (like the example above) or by percentiles (e.g. trim the 5% of observations with the highest value).
 
 For more technical information about `trim`, please see the function documentation within R by using `?trim` or `help(trim)`.
 
