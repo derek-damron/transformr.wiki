@@ -41,7 +41,7 @@ names(df) <- c( 'x'
 pandoc.table(df, style="rmarkdown", split.tables=100)
 ```
 
-`trim` allows you to quickly do these types of transformation, whether you want use raw values (like the example above) or by percentiles (e.g. trim the 5% of observations with the highest value).  Furthermore, `trim` can handle both one-sided and two-sided trimming.
+`trim` allows you to quickly do these types of transformations, whether you want use raw values (like the example above) or by percentiles (e.g. trim the 5% of observations with the highest value).
 
 For more technical information about `trim`, please see the function documentation within R by using `?trim` or `help(trim)`.
 
