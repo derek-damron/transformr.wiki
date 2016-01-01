@@ -1,13 +1,11 @@
-`transform` contains a several different functions that you can use to manipulate numeric and categorical variables.
-
-You can find a brief description of these functions below.  Click on the links for more information!
+`transform` contains a several different functions that you can use to manipulate numeric and categorical variables.  Click on the links for more information!
 
 - **Numeric variables**
-  - [trim][trim]: 
-  - [rescale][rescale]: 
+  - [trim][trim]: "Round" low and/or high values to a specific threshold.
+  - [rescale][rescale]: Change the location and/or spread of the variable.
 
 - **Categorical variables**
-  - [corral][corral]:
+  - [corral][corral]: Group together uncommon or uninteresting values.
 
 [trim]: https://github.com/derek-damron/transform/wiki/trim
 [rescale]: https://github.com/derek-damron/transform/wiki/rescale
