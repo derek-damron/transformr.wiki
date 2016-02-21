@@ -23,6 +23,4 @@ The functions within **transform** all follow the same general layout of `f(x, t
 
 ###### Call it *convenience*.
 
-The functions within **transform** are designed to have "smart" defaults that (hopefully) minimize the amount of programming necessary in common use cases.
-
-For example, the default `type` argument for `trim` is `"smart"`, which will trim based on percentiles if `lo` and `hi` are between zero and one and trim based on values otherwise.  It is the user's prerogative to manually specify the `type` for each individual use of `trim`, but why not try to make like a little bit easier where possible? :)
+The functions within **transform** are designed to have good defaults that (hopefully) minimize the amount of programming necessary in common use cases.
