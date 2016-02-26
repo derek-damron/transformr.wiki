@@ -13,7 +13,7 @@ The graph below shows what the densities of resulting variables would look like 
 
 ![](rescale_files/figure-markdown_github/unnamed-chunk-1-1.png)
 
-`rescale` allows you to quickly and conveniently do these types of transformations, whether you want to rescale using a normal-type transformation (e.g. convert into a standard normal) or a uniform-type transformation (i.e. have a specific minimum and maximum values).
+`rescale` allows you to quickly and conveniently do these types of transformations, whether you want to rescale using a normal-style transformation (e.g. convert into a standard normal) or a min/max-style transformation (i.e. manipulate to have a specific minimum and maximum values).
 
 For more technical information about `rescale`, please see the function documentation within R by using `?rescale` or `help(rescale)`.
 
