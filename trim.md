@@ -1,6 +1,6 @@
 ###### Disclaimer: This Wiki page is meant to be a simple, non-technical introduction to the function `trim`. For technical information about `trim`, please see the function documentation within R by using `?trim` or `help(trim)`.
 
-Trimming is a process by which we "round" values of a numeric variable to have a specified minimum and/or maximum value. Trimming can be useful in a variety of circumstances, such as "capping" a numeric variable a specific value to reduce the effect of high-valued outliers on predictive algorithms.
+Trimming is a process by which we "round" values of a numeric variable to have a specified minimum and/or maximum value. Trimming can be useful in a variety of circumstances, such as "capping" a numeric variable at specific value to reduce the effect of high-valued outliers on predictive algorithms.
 
 Of course, always make sure you understand ***why*** you are trimming a variable before you start brandishing your digital shears at the data.
 
