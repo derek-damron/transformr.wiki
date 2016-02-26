@@ -12,12 +12,12 @@ For example, `trim(x, lo=-1, hi=1)` can be read as "Trim **x** at **-1** and **1
 
 ###### Call it *consistency*.
 
-The functions within **transform** all follow the same general layout of `f(x, type, ...)` where:
+The functions within **transform** all follow the same general layout of `f(x, method, ...)` where:
 
   * `f` is the function being called
   * `x` is the vector being acted upon
-  * `type` is the keyword that determines what steps are taken to create the output
-  * `...` are additional arguments for the function `f` that cannot be generalized (e.g. `lo` in `trim` or `groups` in `corral`)
+  * `method` is the keyword that determines what steps are taken to create the output
+  * `...` are additional arguments for the function `f` that cannot be generalized to other functions (e.g. `lo` in `trim` or `groups` in `corral`)
 
 #### 3. Users should be able to use functions by specifying as few arguments as possible.
 
